@@ -1,0 +1,7 @@
+commit 8abe3047bd71ab54a46ee59cd7260da303e927d9
+Author: DumpTheQuaaludes <DumpTheQuaaludes@github.com>
+Date:   Sun Nov 9 10:43:50 2025 +0000
+
+    added RequestParam for getSearchFormat method in SearchController
+
+ 7 files changed, 3 insertions(+), 3 deletions(-)
